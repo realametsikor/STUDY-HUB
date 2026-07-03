@@ -37,3 +37,33 @@ export interface StudySession {
   sourceType: "pdf" | "image" | "text" | "paste";
   data: StudyData;
 }
+
+// Database Models
+export interface Course {
+  id: string; // e.g. "CSCI-101"
+  code: string; // e.g. "CSCI 101"
+  name: string; // e.g. "Introduction to Computer Science"
+  createdAt?: any;
+}
+
+export interface DocumentModel {
+  id: string;
+  courseId: string;
+  title: string;
+  type: "past_questions" | "slides" | "notes";
+  textContent: string;
+  uploadedAt: any;
+  hasSummary: boolean;
+  hasFlashcards: boolean;
+  hasQuiz: boolean;
+  hasAudio: boolean;
+}
+
+export interface GeneratedContentModel {
+  id: string; // Same as DocumentModel ID
+  summary?: Summary;
+  flashcards?: Flashcard[];
+  quiz?: QuizQuestion[];
+  audioScript?: string;
+  audioUrl?: string;
+}

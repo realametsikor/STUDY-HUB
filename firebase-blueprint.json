@@ -1,0 +1,48 @@
+{
+  "collections": [
+    {
+      "name": "courses",
+      "documents": [
+        {
+          "id": "CSCI-101",
+          "data": {
+            "code": "CSCI 101",
+            "name": "Introduction to Computer Science",
+            "createdAt": "server-timestamp"
+          }
+        },
+        {
+          "id": "ADMN-201",
+          "data": {
+            "code": "ADMN 201",
+            "name": "Business Administration",
+            "createdAt": "server-timestamp"
+          }
+        }
+      ]
+    },
+    {
+      "name": "documents",
+      "documents": [
+        {
+          "id": "sample-doc-1",
+          "data": {
+            "courseId": "CSCI-101",
+            "title": "2024 Midterm Past Questions",
+            "type": "past_questions",
+            "textContent": "Sample text for past questions. 1. What is an algorithm? 2. Explain Big O notation.",
+            "uploadedAt": "server-timestamp",
+            "hasSummary": false,
+            "hasFlashcards": false,
+            "hasQuiz": false,
+            "hasAudio": false
+          }
+        }
+      ]
+    },
+    {
+      "name": "generatedContent",
+      "documents": []
+    }
+  ]
+}
