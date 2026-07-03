@@ -1,0 +1,6 @@
+{
+  "name": "StudyHub",
+  "description": "An AI-powered study companion that converts lecture slides and documents into summaries, flashcards, quizzes, and podcast-style audio summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
